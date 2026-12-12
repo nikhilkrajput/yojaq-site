@@ -1,0 +1,980 @@
+{
+ "product": "Sahayak",
+ "tagline": "AI agents that work inside your company, not in someone else's cloud.",
+ "seller": "QCore Technologies Pvt Ltd",
+ "contact": "contact@qcore.io",
+ "editions": [
+  {
+   "id": "laptop",
+   "name": "Laptop",
+   "for_": "Small firms and teams",
+   "hardware": "One Windows PC, 16 GB RAM or more",
+   "agents": "Up to 3 agents",
+   "model": "Small local model",
+   "payLink": "",
+   "max": "3"
+  },
+  {
+   "id": "server",
+   "name": "Office server",
+   "for_": "Companies up to about 50 staff",
+   "hardware": "One GPU server or workstation",
+   "agents": "Up to 20 agents",
+   "model": "30 to 35 billion parameter local model",
+   "payLink": "",
+   "max": "20"
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise / air-gapped",
+   "for_": "Defence, PSU, banks, hospitals",
+   "hardware": "Your own servers, no internet needed",
+   "agents": "Any number of agents",
+   "model": "Open model of your choice",
+   "payLink": "",
+   "max": "Any"
+  }
+ ],
+ "industries": {
+  "all": "All industries",
+  "msme": "MSME and government suppliers",
+  "startup": "Startups",
+  "manufacturing": "Manufacturing",
+  "defence": "Defence and PSU",
+  "it": "IT and services",
+  "finance": "Banks and finance",
+  "health": "Hospitals and labs",
+  "pharma": "Pharma",
+  "education": "Colleges and universities",
+  "legal": "Law and CA firms",
+  "logistics": "Export and logistics",
+  "agri": "Agriculture and FPOs",
+  "realestate": "Real estate",
+  "energy": "Energy and utilities"
+ },
+ "agents": [
+  {
+   "id": "tender-scout",
+   "name": "Tender scout",
+   "group": "Tenders and government sales",
+   "does": "Reads public tender sites and the bid documents you drop in, twice a day, and keeps only the ones your products can win.",
+   "status": "Ready",
+   "input": "Public tender sites, your product sheet, files you add",
+   "output": "Scored list, instant alerts",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": true
+  },
+  {
+   "id": "bid-analyst",
+   "name": "Bid analyst",
+   "group": "Tenders and government sales",
+   "does": "Studies one tender and answers go, no-go or check first, with the reasons line by line.",
+   "status": "Ready",
+   "input": "Tender listing or bid PDF",
+   "output": "Decision note",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": true
+  },
+  {
+   "id": "proposal-writer",
+   "name": "Proposal writer",
+   "group": "Tenders and government sales",
+   "does": "Writes the first draft of a technical bid or application from your own documents.",
+   "status": "Ready",
+   "input": "Your past proposals and product papers",
+   "output": "Editable draft",
+   "industries": [
+    "startup",
+    "msme",
+    "education"
+   ],
+   "featured": true
+  },
+  {
+   "id": "compliance-officer",
+   "name": "Compliance checklist",
+   "group": "Tenders and government sales",
+   "does": "Lists every certificate, form and declaration a bid needs, and which ones you already hold.",
+   "status": "Ready",
+   "input": "Bid conditions, your registrations",
+   "output": "Checklist with gaps",
+   "industries": [
+    "all"
+   ],
+   "featured": true
+  },
+  {
+   "id": "gem-catalogue",
+   "name": "GeM catalogue manager",
+   "group": "Tenders and government sales",
+   "does": "Keeps your GeM product listings, prices and stock in step with your price list.",
+   "status": "On request",
+   "input": "Price list",
+   "output": "Listing updates for review",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "emd-tracker",
+   "name": "EMD and bank guarantee tracker",
+   "group": "Tenders and government sales",
+   "does": "Tracks earnest money and guarantees, and reminds you to claim them back.",
+   "status": "Pilot",
+   "input": "Bid register",
+   "output": "Reminders",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "corrigendum-watch",
+   "name": "Corrigendum watch",
+   "group": "Tenders and government sales",
+   "does": "Watches tenders you are bidding on and tells you the moment a date or condition changes.",
+   "status": "Pilot",
+   "input": "Tenders you marked",
+   "output": "Alerts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "prebid-queries",
+   "name": "Pre-bid query drafter",
+   "group": "Tenders and government sales",
+   "does": "Drafts the questions to send the buyer before the pre-bid meeting, from gaps in the tender.",
+   "status": "Pilot",
+   "input": "Tender documents, your gaps",
+   "output": "Query letter draft",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": false
+  },
+  {
+   "id": "eligibility-match",
+   "name": "Eligibility matcher",
+   "group": "Tenders and government sales",
+   "does": "Checks turnover, experience, OEM authorisation and MSE or startup exemptions against a tender's criteria.",
+   "status": "Pilot",
+   "input": "Tender criteria, your records",
+   "output": "Eligible, not eligible, or exemption applies",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": false
+  },
+  {
+   "id": "l1-watch",
+   "name": "Bid result and L1 price watch",
+   "group": "Tenders and government sales",
+   "does": "Records who won the tenders you follow and at what price, to sharpen your next quote.",
+   "status": "On request",
+   "input": "Published results",
+   "output": "Price history",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": false
+  },
+  {
+   "id": "vendor-registry",
+   "name": "Vendor registration keeper",
+   "group": "Tenders and government sales",
+   "does": "Keeps GeM, Udyam and PSU vendor registrations current and warns before anything expires.",
+   "status": "Pilot",
+   "input": "Your registrations",
+   "output": "Expiry reminders",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": false
+  },
+  {
+   "id": "hindi-tenders",
+   "name": "Hindi tender reader",
+   "group": "Tenders and government sales",
+   "does": "Reads tenders published in Hindi and summarises them in English.",
+   "status": "On request",
+   "input": "Hindi tender documents",
+   "output": "English summary",
+   "industries": [
+    "msme",
+    "defence",
+    "it"
+   ],
+   "featured": false
+  },
+  {
+   "id": "grant-scout",
+   "name": "Grant and scheme scout",
+   "group": "Grants, schemes and funding",
+   "does": "Watches DST, MeitY, DRDO, iDEX, BIRAC, DLI, Startup India and more for open calls.",
+   "status": "Ready",
+   "input": "Official pages and feeds",
+   "output": "Alerts with deadlines",
+   "industries": [
+    "startup",
+    "education"
+   ],
+   "featured": true
+  },
+  {
+   "id": "deadline-keeper",
+   "name": "Deadline keeper",
+   "group": "Grants, schemes and funding",
+   "does": "Reminds you 7, 3 and 1 days before every deadline you care about.",
+   "status": "Ready",
+   "input": "Your applications list",
+   "output": "Reminders",
+   "industries": [
+    "all"
+   ],
+   "featured": true
+  },
+  {
+   "id": "investor-update",
+   "name": "Investor update writer",
+   "group": "Grants, schemes and funding",
+   "does": "Drafts the monthly investor or board update from the month's work.",
+   "status": "Pilot",
+   "input": "Reports, commits, sales figures",
+   "output": "Draft update",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "csr-finder",
+   "name": "CSR partner finder",
+   "group": "Grants, schemes and funding",
+   "does": "Finds companies whose CSR focus matches your project.",
+   "status": "On request",
+   "input": "Project summary",
+   "output": "Shortlist with reasons",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "daily-reporter",
+   "name": "Daily progress report",
+   "group": "Progress and management",
+   "does": "Writes a daily report per company or team: work done, new leads, deadlines, open items.",
+   "status": "Ready",
+   "input": "Folders, code, trackers",
+   "output": "Report on chat and email",
+   "industries": [
+    "all"
+   ],
+   "featured": true
+  },
+  {
+   "id": "meeting-minutes",
+   "name": "Meeting minutes",
+   "group": "Progress and management",
+   "does": "Turns a meeting recording or notes into minutes with decisions and action items.",
+   "status": "On request",
+   "input": "Recording or notes",
+   "output": "Minutes, tasks in Quipara",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "task-chaser",
+   "name": "Task chaser",
+   "group": "Progress and management",
+   "does": "Reminds owners of overdue items in Quipara and reports who is stuck.",
+   "status": "On request",
+   "input": "Quipara",
+   "output": "Messages, weekly summary",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "kpi-digest",
+   "name": "KPI digest",
+   "group": "Progress and management",
+   "does": "Reads your spreadsheets and writes what changed and why it matters.",
+   "status": "On request",
+   "input": "Excel or database",
+   "output": "Weekly digest",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "researcher",
+   "name": "Company researcher",
+   "group": "Documents and knowledge",
+   "does": "Answers questions from your own documents and says which file each answer comes from.",
+   "status": "Ready",
+   "input": "Your folders",
+   "output": "Answers with sources",
+   "industries": [
+    "all"
+   ],
+   "featured": true
+  },
+  {
+   "id": "office-assistant",
+   "name": "Office assistant",
+   "group": "Documents and knowledge",
+   "does": "Letters, notes, summaries and replies in your house style.",
+   "status": "Ready",
+   "input": "Your documents",
+   "output": "Drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "document-intake",
+   "name": "Document intake (Indic OCR)",
+   "group": "Documents and knowledge",
+   "does": "Reads scanned forms and letters in English and Indian languages into searchable text.",
+   "status": "Pilot",
+   "input": "Scans, photos",
+   "output": "Text and fields",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "translator",
+   "name": "Translator",
+   "group": "Documents and knowledge",
+   "does": "Translates between English, Hindi and other Indian languages, keeping terms consistent.",
+   "status": "Pilot",
+   "input": "Documents",
+   "output": "Translations",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "policy-qa",
+   "name": "Policy help desk",
+   "group": "Documents and knowledge",
+   "does": "Answers staff questions about HR, travel and purchase policies from the policy documents.",
+   "status": "Pilot",
+   "input": "Policy files",
+   "output": "Answers with the clause",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "records-clerk",
+   "name": "Records clerk",
+   "group": "Documents and knowledge",
+   "does": "Files incoming documents into the right folder and names them consistently.",
+   "status": "On request",
+   "input": "Inbox folder",
+   "output": "Organised files",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "reg-watch",
+   "name": "Regulatory watch",
+   "group": "Compliance and regulation",
+   "does": "Watches RBI, SEBI, CDSCO, CERT-In, MeitY and ministry circulars that apply to you.",
+   "status": "Pilot",
+   "input": "Official sites",
+   "output": "Alerts with a plain summary",
+   "industries": [
+    "finance",
+    "pharma",
+    "health"
+   ],
+   "featured": false
+  },
+  {
+   "id": "gst-calendar",
+   "name": "GST and tax calendar",
+   "group": "Compliance and regulation",
+   "does": "Keeps GST, TDS and ROC filing dates and reminds you before each one.",
+   "status": "Pilot",
+   "input": "Your registrations",
+   "output": "Reminders",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "dpdp-checker",
+   "name": "Data protection checker",
+   "group": "Compliance and regulation",
+   "does": "Checks forms and processes against the DPDP Act 2023 and lists what to fix.",
+   "status": "On request",
+   "input": "Forms, process notes",
+   "output": "Gap list",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "audit-prep",
+   "name": "Audit preparation",
+   "group": "Compliance and regulation",
+   "does": "Collects the evidence an auditor will ask for and lists what is missing.",
+   "status": "Pilot",
+   "input": "Your folders",
+   "output": "Evidence pack, gaps",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "iso-docs",
+   "name": "ISO document keeper",
+   "group": "Compliance and regulation",
+   "does": "Keeps ISO 9001 and 27001 procedures current and flags overdue reviews.",
+   "status": "On request",
+   "input": "Procedures",
+   "output": "Review reminders, drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "invoice-check",
+   "name": "Invoice checker",
+   "group": "Finance and accounts",
+   "does": "Matches invoices to purchase orders and receipts and flags differences.",
+   "status": "On request",
+   "input": "Invoices, POs",
+   "output": "Exceptions list",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "gst-recon",
+   "name": "GST reconciliation helper",
+   "group": "Finance and accounts",
+   "does": "Compares your purchase register with GSTR-2B and lists mismatches.",
+   "status": "On request",
+   "input": "Registers",
+   "output": "Mismatch report",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "expense-audit",
+   "name": "Expense audit",
+   "group": "Finance and accounts",
+   "does": "Checks expense claims against policy and flags the unusual ones.",
+   "status": "On request",
+   "input": "Claims",
+   "output": "Flags with reasons",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "collections",
+   "name": "Collections follow-up",
+   "group": "Finance and accounts",
+   "does": "Drafts polite payment reminders for overdue invoices.",
+   "status": "On request",
+   "input": "Receivables list",
+   "output": "Reminder drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "msme-payments",
+   "name": "Delayed payment tracker",
+   "group": "Finance and accounts",
+   "does": "Tracks payments overdue from buyers beyond 45 days and drafts an MSME Samadhaan complaint for you to review.",
+   "status": "On request",
+   "input": "Receivables list",
+   "output": "Overdue list, complaint draft",
+   "industries": [
+    "msme"
+   ],
+   "featured": false
+  },
+  {
+   "id": "lead-research",
+   "name": "Lead researcher",
+   "group": "Sales and customers",
+   "does": "Builds a short profile of a prospect from public information.",
+   "status": "Pilot",
+   "input": "Company name",
+   "output": "One-page profile",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "crm-followup",
+   "name": "CRM follow-up",
+   "group": "Sales and customers",
+   "does": "Reminds sales staff of follow-ups and drafts the message.",
+   "status": "On request",
+   "input": "Quipara or CRM",
+   "output": "Reminders, drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "quote-writer",
+   "name": "Quotation writer",
+   "group": "Sales and customers",
+   "does": "Drafts a quotation from your price list and the customer's request.",
+   "status": "On request",
+   "input": "Price list, request",
+   "output": "Quotation draft",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "support-drafts",
+   "name": "Customer support drafts",
+   "group": "Sales and customers",
+   "does": "Drafts replies to customer emails from your manuals and past answers.",
+   "status": "On request",
+   "input": "Mailbox, manuals",
+   "output": "Reply drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "marketing-writer",
+   "name": "Marketing writer",
+   "group": "Sales and customers",
+   "does": "Writes brochures, posts and website text using only claims your documents support.",
+   "status": "Ready",
+   "input": "Product papers",
+   "output": "Drafts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "competitor-watch",
+   "name": "Competitor watch",
+   "group": "Sales and customers",
+   "does": "Watches competitors' sites, tenders won and news.",
+   "status": "Pilot",
+   "input": "Competitor list",
+   "output": "Weekly digest",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "resume-screen",
+   "name": "Resume screener",
+   "group": "People and HR",
+   "does": "Ranks applications against the job description and explains each ranking.",
+   "status": "On request",
+   "input": "Resumes",
+   "output": "Shortlist",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "onboarding",
+   "name": "Onboarding guide",
+   "group": "People and HR",
+   "does": "Answers a new joiner's questions and walks them through first-week tasks.",
+   "status": "On request",
+   "input": "Handbook",
+   "output": "Chat answers",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "training-tutor",
+   "name": "Training tutor",
+   "group": "People and HR",
+   "does": "Builds short lessons and quizzes from your manuals.",
+   "status": "On request",
+   "input": "Manuals",
+   "output": "Lessons, quizzes",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "leave-attendance",
+   "name": "Attendance summary",
+   "group": "People and HR",
+   "does": "Summarises attendance and leave and flags patterns for HR.",
+   "status": "On request",
+   "input": "Attendance export",
+   "output": "Summary",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "maintenance-log",
+   "name": "Maintenance log analyst",
+   "group": "Operations and plant",
+   "does": "Reads maintenance logs and sensor exports and warns before a machine is likely to fail.",
+   "status": "On request",
+   "input": "Logs, sensor data",
+   "output": "Warnings, work orders",
+   "industries": [
+    "manufacturing",
+    "energy"
+   ],
+   "featured": false
+  },
+  {
+   "id": "quality-capa",
+   "name": "Quality and CAPA writer",
+   "group": "Operations and plant",
+   "does": "Drafts root-cause analysis and corrective actions from defect reports.",
+   "status": "On request",
+   "input": "Defect reports",
+   "output": "CAPA drafts",
+   "industries": [
+    "manufacturing",
+    "pharma"
+   ],
+   "featured": false
+  },
+  {
+   "id": "safety-reports",
+   "name": "Safety incident reporter",
+   "group": "Operations and plant",
+   "does": "Turns incident notes into a proper report and tracks the actions.",
+   "status": "On request",
+   "input": "Incident notes",
+   "output": "Report, actions",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "inspection-ar",
+   "name": "Visual inspection",
+   "group": "Operations and plant",
+   "does": "Finds corrosion and surface defects in photos (from our DRISHTI-AR work).",
+   "status": "On request",
+   "input": "Photos",
+   "output": "Marked images, report",
+   "industries": [
+    "manufacturing",
+    "defence",
+    "energy"
+   ],
+   "featured": false
+  },
+  {
+   "id": "inventory-watch",
+   "name": "Inventory watch",
+   "group": "Operations and plant",
+   "does": "Warns when stock will run out, from consumption history.",
+   "status": "On request",
+   "input": "Stock register",
+   "output": "Reorder alerts",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "procurement",
+   "name": "Procurement helper",
+   "group": "Operations and plant",
+   "does": "Compares vendor quotes on price, terms and delivery.",
+   "status": "On request",
+   "input": "Quotes",
+   "output": "Comparison sheet",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "siem-triage",
+   "name": "Security alert triage",
+   "group": "Security and IT",
+   "does": "Groups and explains security alerts from your SIEM (works with our Krypten).",
+   "status": "On request",
+   "input": "SIEM alerts",
+   "output": "Incidents with next steps",
+   "industries": [
+    "it",
+    "finance",
+    "defence"
+   ],
+   "featured": false
+  },
+  {
+   "id": "osint",
+   "name": "Open-source intelligence",
+   "group": "Security and IT",
+   "does": "Collects public information on a subject for authorised investigations (from our DRISHTI OSINT).",
+   "status": "On request",
+   "input": "Search terms",
+   "output": "Intelligence report",
+   "industries": [
+    "defence"
+   ],
+   "featured": false
+  },
+  {
+   "id": "vuln-digest",
+   "name": "Vulnerability digest",
+   "group": "Security and IT",
+   "does": "Matches new CVEs to the software you run.",
+   "status": "Pilot",
+   "input": "Software list",
+   "output": "Weekly digest",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "it-helpdesk",
+   "name": "IT help desk",
+   "group": "Security and IT",
+   "does": "Answers routine IT questions and drafts tickets in Quipara.",
+   "status": "On request",
+   "input": "IT guides",
+   "output": "Answers, tickets",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "pqc-inventory",
+   "name": "Crypto inventory",
+   "group": "Security and IT",
+   "does": "Lists where your systems use cryptography that quantum computers will break.",
+   "status": "On request",
+   "input": "Configs, code",
+   "output": "Inventory and plan",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "hospital-claims",
+   "name": "Hospital claims check",
+   "group": "Sector packs",
+   "does": "Checks insurance claim files for missing papers before submission.",
+   "status": "On request",
+   "input": "Claim files",
+   "output": "Checklist",
+   "industries": [
+    "health"
+   ],
+   "featured": false
+  },
+  {
+   "id": "lab-reports",
+   "name": "Lab report summariser",
+   "group": "Sector packs",
+   "does": "Summarises lab reports for doctors, inside the hospital network.",
+   "status": "On request",
+   "input": "Reports",
+   "output": "Summaries",
+   "industries": [
+    "health"
+   ],
+   "featured": false
+  },
+  {
+   "id": "bank-kyc",
+   "name": "KYC document check",
+   "group": "Sector packs",
+   "does": "Checks KYC documents for completeness and mismatches.",
+   "status": "On request",
+   "input": "Documents",
+   "output": "Exceptions",
+   "industries": [
+    "finance"
+   ],
+   "featured": false
+  },
+  {
+   "id": "naac-nba",
+   "name": "Accreditation files (NAAC/NBA)",
+   "group": "Sector packs",
+   "does": "Collects and drafts accreditation criteria evidence for colleges.",
+   "status": "Pilot",
+   "input": "College records",
+   "output": "Draft files",
+   "industries": [
+    "education"
+   ],
+   "featured": false
+  },
+  {
+   "id": "student-desk",
+   "name": "Student help desk",
+   "group": "Sector packs",
+   "does": "Answers student questions about courses, fees and rules.",
+   "status": "On request",
+   "input": "Prospectus, rules",
+   "output": "Chat answers",
+   "industries": [
+    "education"
+   ],
+   "featured": false
+  },
+  {
+   "id": "contract-review",
+   "name": "Contract review",
+   "group": "Sector packs",
+   "does": "Flags risky clauses and missing terms in contracts for your lawyer.",
+   "status": "On request",
+   "input": "Contracts",
+   "output": "Clause notes",
+   "industries": [
+    "legal"
+   ],
+   "featured": false
+  },
+  {
+   "id": "export-docs",
+   "name": "Export document check",
+   "group": "Sector packs",
+   "does": "Checks invoices, packing lists and certificates against each other.",
+   "status": "On request",
+   "input": "Shipment papers",
+   "output": "Mismatch list",
+   "industries": [
+    "logistics"
+   ],
+   "featured": false
+  },
+  {
+   "id": "agri-advisory",
+   "name": "Farmer advisory",
+   "group": "Sector packs",
+   "does": "Answers crop and scheme questions in local languages for FPOs.",
+   "status": "On request",
+   "input": "Scheme and crop guides",
+   "output": "Answers",
+   "industries": [
+    "agri"
+   ],
+   "featured": false
+  },
+  {
+   "id": "real-estate-rera",
+   "name": "RERA and approvals tracker",
+   "group": "Sector packs",
+   "does": "Tracks project approvals and RERA filings.",
+   "status": "On request",
+   "input": "Project files",
+   "output": "Reminders",
+   "industries": [
+    "realestate"
+   ],
+   "featured": false
+  },
+  {
+   "id": "sandesh-alerts",
+   "name": "Sandesh alerts and commands",
+   "group": "Messaging and control",
+   "does": "Every agent reports on Sandesh, end-to-end encrypted, and takes commands from authorised staff only.",
+   "status": "Pilot",
+   "input": "Agents",
+   "output": "Encrypted chat",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "quipara-sync",
+   "name": "Quipara work tracking",
+   "group": "Messaging and control",
+   "does": "Turns opportunities, tasks and drafts into tracked items with owners and deadlines in Quipara. Connector in development.",
+   "status": "On request",
+   "input": "Agents",
+   "output": "Quipara issues, dashboards",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  },
+  {
+   "id": "email-telegram",
+   "name": "Email and Telegram alerts",
+   "group": "Messaging and control",
+   "does": "The same alerts by email or Telegram for staff who prefer them.",
+   "status": "Pilot",
+   "input": "Agents",
+   "output": "Messages",
+   "industries": [
+    "all"
+   ],
+   "featured": false
+  }
+ ],
+ "site": "https://qcore.io"
+}
