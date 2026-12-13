@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sahayak by QCore</title>
-<meta name="claude:search" content="Product website for Sahayak, a set of on-premises AI agents for Indian businesses that find tenders and grants, judge go or no-go, draft bids and report daily over an encrypted messenger. Visitors browse a filterable catalogue of agents, pick an edition and prepare a quote request. White and black monograph look with concrete grey planes, a phone chat mock-up and a cut-away drawing of a company building.">
-<meta name="description" content="Sahayak watches tenders and grants twice a day, tells you go or no-go, and writes the first draft. It runs on your own computer; your documents are not sent to a cloud AI. By QCore Technologies.">
+<title>Yojaq by QCore</title>
+<meta name="claude:search" content="Product website for Yojaq, a set of on-premises AI agents for Indian businesses that find tenders and grants, judge go or no-go, draft bids and report daily over an encrypted messenger. Visitors browse a filterable catalogue of agents, pick an edition and prepare a quote request. White and black monograph look with concrete grey planes, a phone chat mock-up and a cut-away drawing of a company building.">
+<meta name="description" content="Yojaq watches tenders and grants twice a day, tells you go or no-go, and writes the first draft. It runs on your own computer; your documents are not sent to a cloud AI. By QCore Technologies.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23ffe600' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yojaq by QCore">
+<meta property="og:title" content="Yojaq: never miss a tender you could have won">
+<meta property="og:description" content="AI agents that watch tenders and grants, judge go or no-go and draft the bid, on your own computer. By QCore Technologies.">
+<meta property="og:url" content="https://yojaq.qcore.io/">
+<link rel="canonical" href="https://yojaq.qcore.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#top" aria-label="Sahayak home"><span class="logo" aria-hidden="true"></span>Sahayak <small>by QCore</small></a>
+  <a class="brand" href="#top" aria-label="Yojaq home"><span class="logo" aria-hidden="true"></span>Yojaq <small>by QCore</small></a>
   <nav aria-label="Main">
     <a href="#inside">How it works</a>
     <a href="#agents">Agents</a>
@@ -29,7 +35,7 @@
 <section class="hero" id="top">
   <div class="copy">
     <h1>Never miss a tender you could have won.</h1>
-    <p class="lead">Sahayak watches tenders and grants twice a day, tells you go or no-go, and writes the first draft.
+    <p class="lead">Yojaq watches tenders and grants twice a day, tells you go or no-go, and writes the first draft.
       It runs on your own computer, so your documents are never sent to a cloud AI. Updates reach your phone end-to-end
       encrypted, and you reply to put the agents to work.</p>
     <div class="cta">
@@ -78,7 +84,7 @@
     </div>
     <figure class="drawing">
       <svg viewBox="0 0 1200 560" role="img" aria-labelledby="dt dd">
-        <title id="dt">How Sahayak sits in a company</title>
+        <title id="dt">How Yojaq sits in a company</title>
         <desc id="dd">Public tender and scheme pages outside the building are read by agents on a server inside. The server sends drafts to a work tracker on a desk screen and encrypted messages to a phone. A cloud above the roof is crossed out.</desc>
         <defs>
           <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
@@ -273,11 +279,11 @@
 
 <footer class="foot">
   <div class="wrap fgrid">
-    <div><p class="brand"><span class="logo" aria-hidden="true"></span>Sahayak</p>
+    <div><p class="brand"><span class="logo" aria-hidden="true"></span>Yojaq</p>
       <p class="mute">A product of <span data-seller>QCore Technologies Pvt Ltd</span>. Made in India.</p></div>
     <div><p>Write to us: <a data-contact-link href="mailto:contact@qcore.io"><span data-contact>contact@qcore.io</span></a></p>
       <p>Company: <a href="https://qcore.io" rel="noopener">qcore.io</a></p></div>
-    <p class="mute small">Sahayak is a working product name. Each agent shows whether it is Ready, Pilot or On request.</p>
+    <p class="mute small">Each agent shows whether it is Ready, Pilot or On request. This site sets no cookies and sends nothing anywhere; a package you build is kept only in your own browser.</p>
   </div>
 </footer>
 
@@ -285,10 +291,10 @@
   <li class="agent">
     <div class="nm"><h3></h3><span class="badge"></span></div>
     <p class="does"></p>
-    <p class="io"><span class="in"></span> <span class="arrow" aria-hidden="true">→</span> <span class="out"></span></p>
+    <dl class="io"><dt>Reads</dt><dd class="reads"></dd><dt>Gives you</dt><dd class="gives"></dd></dl>
     <button class="btn add" type="button" aria-pressed="false">Add</button>
   </li>
 </template>
-<script src="app.js" defer></script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>

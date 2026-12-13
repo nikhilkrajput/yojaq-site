@@ -1,4 +1,4 @@
-// Sahayak website. All content comes from data/catalogue.json; nothing is sent anywhere from this page.
+// Yojaq website. All content comes from data/catalogue.json; nothing is sent anywhere from this page.
 {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -67,8 +67,8 @@
         bd.textContent = a.status;
         bd.className = 'badge ' + a.status.replace(' ', '-');
         $('.does', n).textContent = a.does;
-        $('.in', n).textContent = a.input;
-        $('.out', n).textContent = a.output;
+        $('.reads', n).textContent = a.input;
+        $('.gives', n).textContent = a.output;
         const b = $('.add', n);
         b.dataset.id = a.id;
         b.setAttribute('aria-label', `Add ${a.name} to your package`);
@@ -167,7 +167,7 @@
         '', 'Notes:', String(f.get('notes') || '-'),
       ].join('\n');
       $('#outText').textContent = text;
-      $('#mailLink').href = `mailto:${cat.contact}?subject=${encodeURIComponent('Sahayak pilot request: ' + f.get('org'))}&body=${encodeURIComponent(text)}`;
+      $('#mailLink').href = `mailto:${cat.contact}?subject=${encodeURIComponent('Yojaq pilot request: ' + f.get('org'))}&body=${encodeURIComponent(text)}`;
       $('#out').hidden = false;
       $('#out').scrollIntoView({ block: 'nearest' });
     });
