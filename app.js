@@ -16,7 +16,6 @@
     const byId = Object.fromEntries(cat.agents.map((a) => [a.id, a]));
     const groups = [...new Set(cat.agents.map((a) => a.group))];
     $('#nAgents').textContent = cat.agents.length;
-    $('#nReady').textContent = cat.agents.filter((a) => a.status === 'Ready').length;
     $$('[data-seller]').forEach((el) => (el.textContent = cat.seller));
     $$('[data-contact]').forEach((el) => (el.textContent = cat.contact));
     $$('[data-contact-link]').forEach((el) => (el.href = 'mailto:' + cat.contact));
@@ -91,9 +90,9 @@
     $('#editionCards').innerHTML = cat.editions.map((e) => `
       <article class="edition" data-id="${esc(e.id)}">
         <h3>${esc(e.name)}</h3>
-        <p class="n">${esc(e.max)}<small>${e.max === 'Any' ? 'number of agents' : 'agents at most'}</small></p>
-        <ul><li>${esc(e.for_)}</li><li>${esc(e.hardware)}</li><li>${esc(e.model)}</li><li>${e.id === 'laptop' ? 'Alerts by Sandesh or email' : 'Sandesh relay on your server; Quipara tracker as the connector ships'}</li></ul>
-        <button class="btn" type="button">Choose ${esc(e.name)}</button>
+        <p class="n">${esc(e.max)}<small>${esc(e.label || (e.max === 'Any' ? 'number of agents' : 'agents at most'))}</small></p>
+        <ul><li>${esc(e.for_)}</li><li>${esc(e.hardware)}</li><li>${esc(e.model)}</li><li>${esc(e.alerts || 'Sandesh relay on your server; Quipara tracker as the connector ships')}</li></ul>
+        <div class="row">${e.download ? `<a class="btn dl" href="${esc(e.download)}">Download</a>` : ''}<button class="btn" type="button">Choose ${esc(e.name)}</button></div>
       </article>`).join('');
     $('#editionCards').addEventListener('click', (e) => {
       const c = e.target.closest('.edition');

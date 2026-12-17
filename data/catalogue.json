@@ -9,10 +9,13 @@
    "name": "Laptop",
    "for_": "Small firms and teams",
    "hardware": "One Windows PC, 16 GB RAM or more",
-   "agents": "Up to 3 agents",
+   "agents": "The 6 built-in agents and up to 3 of your own",
    "model": "Small local model",
    "payLink": "",
-   "max": "3"
+   "max": "3",
+   "label": "agents of your own, beside the 6 built in",
+   "download": "download.html",
+   "alerts": "Alerts by email or Telegram"
   },
   {
    "id": "server",
@@ -57,9 +60,9 @@
    "id": "tender-scout",
    "name": "Tender scout",
    "group": "Tenders and government sales",
-   "does": "Reads public tender sites and the bid documents you drop in, twice a day, and keeps only the ones your products can win.",
-   "status": "Ready",
-   "input": "Public tender sites, your product sheet, files you add",
+   "does": "Collects new tenders from a licensed source for your field, twice a day, and keeps only the ones your products can win.",
+   "status": "Pilot",
+   "input": "A tender source agreed with you, your product sheet",
    "output": "Scored list, instant alerts",
    "industries": [
     "msme",
@@ -74,7 +77,7 @@
    "group": "Tenders and government sales",
    "does": "Studies one tender and answers go, no-go or check first, with the reasons line by line.",
    "status": "Ready",
-   "input": "Tender listing or bid PDF",
+   "input": "The tender PDF or Word file you add",
    "output": "Decision note",
    "industries": [
     "msme",
@@ -229,7 +232,7 @@
    "id": "grant-scout",
    "name": "Grant and scheme scout",
    "group": "Grants, schemes and funding",
-   "does": "Watches DST, MeitY, DRDO, iDEX, BIRAC, DLI, Startup India and more for open calls.",
+   "does": "Watches iDEX, BIRAC, DLI, ISRO, ANRF, TDB and other official pages twice a day for open calls.",
    "status": "Ready",
    "input": "Official pages and feeds",
    "output": "Alerts with deadlines",
@@ -285,7 +288,7 @@
    "does": "Writes a daily report per company or team: work done, new leads, deadlines, open items.",
    "status": "Ready",
    "input": "Folders, code, trackers",
-   "output": "Report on chat and email",
+   "output": "Report on screen, by email or Telegram",
    "industries": [
     "all"
    ],

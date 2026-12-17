@@ -1,0 +1,30 @@
+{
+ "version": "1.0",
+ "file": "download/Yojaq-1.0.zip",
+ "size": 119968,
+ "sha256": "13be01e5475a1edf893cf1494aa31ad0d29f317da0948dcab5306b1dfd52634f",
+ "date": "2026-12-18",
+ "plans": [
+  {
+   "name": "Pilot",
+   "price": 0,
+   "days": 30,
+   "about": "30 days on one computer. The amount is taken off the first year.",
+   "pay_link": ""
+  },
+  {
+   "name": "Tender Desk",
+   "price": 0,
+   "days": 365,
+   "about": "One computer, one company, all built-in agents and 3 of your own.",
+   "pay_link": ""
+  },
+  {
+   "name": "Office",
+   "price": 0,
+   "days": 365,
+   "about": "Up to 5 companies, 20 agents of your own, installation and training.",
+   "pay_link": ""
+  }
+ ]
+}
