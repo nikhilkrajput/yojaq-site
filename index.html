@@ -16,14 +16,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="#top" aria-label="Yojaq home"><span class="logo" aria-hidden="true"></span>Yojaq <small>by QCore</small></a>
   <nav aria-label="Main">
-    <a href="#player">Watch</a>
+    <a href="#film">Watch</a>
     <a href="work.html">Yojaq Work</a>
     <a href="#how">Tender desk</a>
     <a href="product.html">Product</a>
@@ -45,8 +45,7 @@
     <div class="cta">
       <a class="btn work" href="work.html">See Yojaq Work</a>
       <a class="btn go" href="download.html">Download the tender desk</a>
-      <a class="btn play" href="#player">Watch it work <small>45 s</small></a>
-      <a class="btn film" href="film.html" data-film>The film <small>1:12, with sound</small></a>
+      <a class="btn play" href="#film">Watch the film <small>1:12, with sound</small></a>
     </div>
     <dl class="facts">
       <div><dt>45</dt><dd>agents in three teams, at work in our own companies</dd></div>
@@ -103,27 +102,20 @@
 <section class="band dark film" id="watch" aria-labelledby="watch-h">
   <div class="wrap">
     <div class="split">
-      <h2 id="watch-h">See the tender desk work.</h2>
-      <p>A real recording of Yojaq 1.0 on an ordinary laptop: a tender goes in, the answer comes out with its reasons. The minutes the AI spends
-        thinking are cut out. The company and the tender are samples.</p>
+      <h2 id="watch-h">Watch the agents work.</h2>
+      <p>A request comes in. A manager agent splits it, specialist agents draft from your company's facts, a reviewer agent checks every draft,
+        and a person approves from the phone. 72 seconds, with sound. The tasks and names in it are samples.</p>
     </div>
-    <div class="player" id="player">
-      <div class="screen">
-        <video id="tour" muted playsinline loop preload="none" poster="video/yojaq-tour.jpg" width="1280" height="800"
-               aria-describedby="tour-text">
-          <source src="video/yojaq-tour.mp4" type="video/mp4">
+    <div class="player reel-box" id="film">
+      <div class="screen reel">
+        <video id="reel" controls playsinline preload="none" poster="video/yojaq-film.jpg" width="1920" height="1080" aria-describedby="reel-text">
+          <source src="video/yojaq-film.mp4" type="video/mp4">
+          <track kind="captions" src="video/yojaq-film.en.vtt" srclang="en" label="English">
         </video>
-        <p class="caption" id="caption" aria-live="off"></p>
-        <button class="toggle" id="toggle" type="button" aria-label="Play the video"><span aria-hidden="true"></span></button>
       </div>
-      <ol class="chapters" id="chapters">
-        <li><button type="button" data-at="0" data-say="Add the tender as you downloaded it"><i></i><b>1</b> Add the tender</button></li>
-        <li><button type="button" data-at="18.2" data-say="The answer, minutes later: Check first"><i></i><b>2</b> Go, no-go or check first</button></li>
-        <li><button type="button" data-at="25.6" data-say="Every condition: met, not met or to confirm"><i></i><b>3</b> Read why, line by line</button></li>
-        <li><button type="button" data-at="34.1" data-say="Letters, checklists, company profiles"><i></i><b>4</b> Any other office work</button></li>
-      </ol>
-      <p class="mute small" id="tour-text">What the video shows: the tender document is added, Yojaq reads the conditions, compares them with the company's facts and
-        answers Check first: turnover and past orders are met, the ISO 9001 certificate and a NABL load test report are missing. Then a company profile is asked for.</p>
+      <p class="mute small" id="reel-text">The film shows a request on the work board, the manager agent handing parts to the tender reader, eligibility checker and
+        papers planner, drafts with points to confirm, a reviewer flagging a claim the facts do not back, and the director approving from the phone.
+        <a href="film.html" data-film>The words of the film</a> &middot; <a href="video/yojaq-film.mp4" download>Download the video (MP4, 7 MB)</a></p>
     </div>
   </div>
 </section>
@@ -133,7 +125,7 @@
     <div class="split">
       <h2 id="how-h">The tender desk, step by step.</h2>
       <p>The first team, and the part you can <a href="download.html">download</a> today for one computer. Five steps from your company's facts to a bid you
-        can sign. The agents prepare; a person in your company decides, signs and submits.</p>
+        can sign. The agents prepare; a person in your company decides, signs and submits. <a href="#player">See a recording of it</a>.</p>
     </div>
     <ol class="flow">
       <li>
@@ -169,6 +161,34 @@
       </li>
     </ol>
     <p class="cta"><a class="btn" href="product.html">The full product, screen by screen</a></p>
+  </div>
+</section>
+
+<section class="band dark film" id="desk-video" aria-labelledby="desk-video-h">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="desk-video-h">See the tender desk work.</h2>
+      <p>A real recording of Yojaq 1.0 on an ordinary laptop: a tender goes in, the answer comes out with its reasons. The minutes the AI spends
+        thinking are cut out. The company and the tender are samples.</p>
+    </div>
+    <div class="player" id="player">
+      <div class="screen">
+        <video id="tour" muted playsinline loop preload="none" poster="video/yojaq-tour.jpg" width="1280" height="800"
+               aria-describedby="tour-text">
+          <source src="video/yojaq-tour.mp4" type="video/mp4">
+        </video>
+        <p class="caption" id="caption" aria-live="off"></p>
+        <button class="toggle" id="toggle" type="button" aria-label="Play the video"><span aria-hidden="true"></span></button>
+      </div>
+      <ol class="chapters" id="chapters">
+        <li><button type="button" data-at="0" data-say="Add the tender as you downloaded it"><i></i><b>1</b> Add the tender</button></li>
+        <li><button type="button" data-at="18.2" data-say="The answer, minutes later: Check first"><i></i><b>2</b> Go, no-go or check first</button></li>
+        <li><button type="button" data-at="25.6" data-say="Every condition: met, not met or to confirm"><i></i><b>3</b> Read why, line by line</button></li>
+        <li><button type="button" data-at="34.1" data-say="Letters, checklists, company profiles"><i></i><b>4</b> Any other office work</button></li>
+      </ol>
+      <p class="mute small" id="tour-text">What the video shows: the tender document is added, Yojaq reads the conditions, compares them with the company's facts and
+        answers Check first: turnover and past orders are met, the ISO 9001 certificate and a NABL load test report are missing. Then a company profile is asked for.</p>
+    </div>
   </div>
 </section>
 

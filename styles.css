@@ -280,6 +280,12 @@ h2.first { margin-bottom: clamp(28px, 4vw, 52px); }
 .chapters button[aria-current], .chapters button:hover { color: #fff; }
 .chapters button:focus-visible { outline: 3px solid var(--y); outline-offset: 4px; box-shadow: none; }
 .film #tour-text { max-width: 80ch; }
+/* the film on the home page: 16:9, the browser's own controls (sound, full screen, subtitles) */
+.film .screen.reel { max-width: calc((100svh - 96px) * 16 / 9); }
+.screen.reel video { aspect-ratio: 16 / 9; cursor: auto; }
+.film #reel-text { max-width: 80ch; width: 100%; margin-inline: auto; max-width: min(80ch, calc((100svh - 96px) * 16 / 9)); }
+#reel-text a { color: var(--y); }
+#film { scroll-margin-top: 4px; }
 
 /* how it works */
 .flow { list-style: none; margin: 0; padding: 0; counter-reset: st; border-bottom: 1px solid var(--hair); }
@@ -396,6 +402,7 @@ h2.first { margin-bottom: clamp(28px, 4vw, 52px); }
   html { scroll-padding-top: 108px; }
   #player { scroll-margin-top: 4px; }
   .film .screen, .film .chapters { max-width: calc((100svh - 132px) * 1.6); }
+  #film { scroll-margin-top: 4px; } .film .screen.reel { max-width: calc((100svh - 132px) * 16 / 9); }
   .pd-toc { top: 112px; } .pd-body section { scroll-margin-top: 116px; }
   .top { flex-wrap: wrap; row-gap: 0; padding-bottom: 0; }
   .top .get { margin-left: auto; order: 2; }
