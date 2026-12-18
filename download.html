@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download Yojaq</title>
-<meta name="description" content="Download and install Yojaq on your computer in five steps. Set up your company, enter your subscription key and check your first tender.">
+<title>Install Yojaq</title>
+<meta name="description" content="Install Yojaq with one line and a setup window. Set up your company, enter your subscription key, and connect your phone through Telegram.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23ffe600' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://nikhilkrajput.github.io/yojaq-site/download.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,14 +32,20 @@
 <main id="main">
 <section class="getit">
   <div class="wrap">
-    <img class="peek" src="img/check.png" width="1360" height="850" alt="">
-    <h1>Download Yojaq</h1>
-    <p class="lead">Set it up and look around first. Searches and agents start when you enter a subscription key.</p>
+    <img class="peek win" src="img/setup.png" width="656" height="559" alt="The Yojaq setup window installing, with a tick for each finished step">
+    <h1>Install Yojaq</h1>
+    <p class="lead">One line starts a setup window that does the rest. About 10 minutes, most of it the download of the AI model.</p>
+    <div class="cmd"><code id="cmd">powershell -ep Bypass -c "irm https://nikhilkrajput.github.io/yojaq-site/install.ps1 | iex"</code><button type="button" id="copy" aria-describedby="copied">Copy</button></div>
+    <ol class="mini">
+      <li>Press the <b>Windows key</b> and <b>R</b> together.</li>
+      <li>Paste the line with <b>Ctrl+V</b> and press <b>Enter</b>.</li>
+      <li>In the setup window press <b>Next</b>, then <b>Install</b>.</li>
+    </ol>
+    <p id="copied" class="mute" aria-live="polite">Set it up and look around first. Searches and agents start when you enter a subscription key.</p>
     <div class="cta">
-      <a id="file" class="btn go big" href="download/Yojaq-1.0.zip" download>Download Yojaq</a>
+      <a class="btn big" href="#zip">Use the zip file instead</a>
       <a class="btn big" href="#plans">See the plans</a>
     </div>
-    <p id="about" class="mute"></p>
     <dl class="needs">
       <div><dt>System</dt><dd>Windows 10 or 11</dd></div>
       <div><dt>Memory</dt><dd>16 GB or more</dd></div>
@@ -51,15 +57,18 @@
 
 <section class="band" id="install">
   <div class="wrap">
-    <h2 class="first">Install it</h2>
+    <h2 class="first">Install it, step by step</h2>
     <ol class="how">
-      <li><h3>Unpack the file</h3><p>Open your Downloads folder, right-click <b>Yojaq-1.0.zip</b> and choose <b>Extract All</b>.</p></li>
-      <li><h3>Start the installer</h3><p>In the new folder, double-click <b>Install.cmd</b>. The program does not carry a publisher certificate yet, so Windows may show a blue
-        warning. Choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
-      <li><h3>Answer the questions with y</h3><p>The installer loads Python, a few free libraries, the program Ollama and a free AI model of about 2.5 GB. How long this takes depends on your
-        internet connection. It needs no administrator password.</p></li>
-      <li><h3>Open Yojaq</h3><p>Use the icon on your Desktop. Go to <b>Set up</b>, add your company, and say what you sell. Add your certificates and past bids under <b>Documents</b>.</p></li>
+      <li><h3>Copy the line</h3><p>Press <b>Copy</b> at the top of this page, or select the whole line and press <b>Ctrl+C</b>.</p></li>
+      <li><h3>Open the Run box</h3><p>Press the <b>Windows key</b> and <b>R</b> together. Paste the line with <b>Ctrl+V</b> and press <b>Enter</b>. A small window shows the download
+        and the check of the file for a few seconds; then the setup window opens.</p></li>
+      <li><h3>Follow the setup window</h3><p>It shows what your computer has. Press <b>Next</b>, check the folders, then <b>Install</b>. It loads Python, the free AI program
+        Ollama and the AI model of about 2.5 GB only if they are missing, and adds Yojaq to the Start menu. No administrator password is needed, and you can work meanwhile.</p></li>
+      <li><h3>Open Yojaq</h3><p><b>Finish</b> opens it in your web browser. Later, use the <b>Yojaq</b> icon on the Desktop or in the Start menu. Go to <b>Set up</b>, add your
+        company and say what you sell, then add your profile, certificates and past bids under <b>Documents</b>.</p></li>
       <li><h3>Enter your key</h3><p>Under <b>Set up</b>, <b>Subscription</b>, paste the key you got from us. It is checked on your computer; nothing is reported to us.</p></li>
+      <li><h3>Connect your phone</h3><p>If you like: press <b>Set up alerts</b> at the top of Yojaq and connect Telegram. It takes about three minutes; see
+        <a href="#phone">On your phone</a> below.</p></li>
     </ol>
   </div>
 </section>
@@ -74,6 +83,48 @@
       <figure><img src="img/ask.png" width="1360" height="850" alt="The page for asking the agents, with examples and a result" loading="lazy"><figcaption><h3>Let it write</h3><p><b>Write the draft</b> on a tender makes the first version of the bid, ready for Word. Under <b>Ask the agents</b> you get checklists, letters and company profiles. You can add agents of your own.</p></figcaption></figure>
     </div>
     <p class="mute small">The company and the tenders in these pictures are made up. The answer is a real one by the program. Drafts and answers can contain mistakes: check every fact before you use it. The agents never submit, send or pay anything.</p>
+  </div>
+</section>
+
+<section class="band" id="phone">
+  <div class="wrap">
+    <h2 class="first">On your computer and on your phone</h2>
+    <div class="two">
+      <div>
+        <h3>On the computer</h3>
+        <p>Yojaq runs on your Windows laptop or desktop and opens in its web browser. That page is only reachable from the same computer, so your documents
+          stay there. The search for grants runs at 08:30 and 15:30 and the daily report at 19:00. If the computer was off, they run when it is next on.</p>
+        <h3>On your phone</h3>
+        <p>Connect Telegram once with <b>Set up alerts</b>. Your own Telegram bot then sends you the daily report and new matches, and you can give it work
+          by writing to it. The phone shows the answers; the files stay on the computer, which has to be on and online to reply.</p>
+      </div>
+      <table class="cmds">
+        <caption>What you can write to your bot</caption>
+        <tbody>
+          <tr><td><code>top</code></td><td>the best open opportunities</td></tr>
+          <tr><td><code>report</code></td><td>today's report</td></tr>
+          <tr><td><code>ask Example a letter to the bank for a new current account</code></td><td>office work for your company (use its short name)</td></tr>
+          <tr><td><code>analyse 12</code> &nbsp; <code>draft 12</code></td><td>Go or No-go for item 12, or the first draft of the bid</td></tr>
+          <tr><td><code>interested 12</code> &nbsp; <code>ignore 12</code> &nbsp; <code>applied 12</code></td><td>mark an item</td></tr>
+          <tr><td><code>tasks</code> &nbsp; <code>status</code> &nbsp; <code>help</code></td><td>what the agents are doing, and all commands</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band plane" id="zip">
+  <div class="wrap">
+    <div class="split">
+      <h2>Another way: the zip file</h2>
+      <p>For computers where the Run box is switched off. Windows marks every downloaded file, and with Smart App Control on it can stop a marked
+        <b>Install.cmd</b> without offering to run it anyway. Unblocking the zip first removes the mark from everything inside.</p>
+    </div>
+    <ol class="how">
+      <li><h3>Download it</h3><p><a id="file" href="download/Yojaq-1.0.zip" download>Download the zip file</a>. <span id="about"></span></p></li>
+      <li><h3>Unblock it</h3><p>Right-click the file in your Downloads folder, choose <b>Properties</b>, tick <b>Unblock</b> at the bottom and press <b>OK</b>.</p></li>
+      <li><h3>Unpack and start</h3><p>Right-click it again, choose <b>Extract All</b>, then double-click <b>Install.cmd</b> in the new folder. The same setup window opens.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -92,11 +143,22 @@
   <div class="wrap qa">
     <h2>If something does not work</h2>
     <div>
-      <details><summary>The installer stops, or the window closes</summary><p>Check the internet connection and start <b>Install.cmd</b> again. It continues where it stopped, and your data stays.</p></details>
-      <details><summary>The agents say the AI model is not answering</summary><p>Restart the computer once after the installation. If that does not help, run <b>Install.cmd</b> again and answer y when it asks about the AI model.</p></details>
-      <details><summary>How do I update?</summary><p>Download the newest file here, unpack it and run <b>Install.cmd</b>. Your settings, your key and your documents stay.</p></details>
-      <details><summary>How do I remove it?</summary><p>Run <b>Uninstall.cmd</b> in the program folder. It removes the icon and the daily work. Your files stay until you delete them yourself.</p></details>
-      <details><summary>How can I check that the file is genuine?</summary><p>Its SHA-256 number is:<br><code id="sha" class="sha"></code><br>In PowerShell, <code>Get-FileHash</code> followed by the file name shows the number of your copy.</p></details>
+      <details><summary>Windows says it protected the computer, or nothing happens</summary><p>Use the one line at the top of this page: it brings no marked files, so
+        there is nothing for Windows to stop. With the zip file, unblock it before you unpack it (see <a href="#zip">the zip file</a>).</p></details>
+      <details><summary>Is the one line safe? What does it do?</summary><p>It reads <a href="https://github.com/nikhilkrajput/yojaq-site/blob/main/install.ps1" rel="noopener">install.ps1</a> from this site (the link shows it). That
+        file downloads the zip, checks that it is exactly the published one (SHA-256), unpacks it in your temporary folder and opens the setup window. Nothing is
+        installed before you press <b>Install</b>. Python and Ollama come from python.org and ollama.com, and run only after Windows confirms their publisher's signature.</p></details>
+      <details><summary>The setup window shows a red message</summary><p>Press <b>Try again</b>: it continues where it stopped, and your settings stay. If it stops again,
+        press <b>Open the setup log</b> and send us the file.</p></details>
+      <details><summary>The agents say the AI model is not answering</summary><p>Restart the computer once after the installation. If that does not help, run the line
+        again and keep <b>Load the AI model</b> ticked.</p></details>
+      <details><summary>How do I update?</summary><p>Run the same line again. The window says <b>Update</b>; your settings, your key, the drafts and your documents stay.</p></details>
+      <details><summary>How do I remove it?</summary><p>Windows Settings, <b>Apps</b>, <b>Installed apps</b>, <b>Yojaq</b>, <b>Uninstall</b>. Your company files and the drafts stay.
+        Tick the box in the window if the settings and the key should go too.</p></details>
+      <details><summary>Does it work on a Mac, or on the phone alone?</summary><p>It needs a Windows 10 or 11 computer, which does the work. From the phone you use it
+        through Telegram, as described under <a href="#phone">On your phone</a>.</p></details>
+      <details><summary>How can I check that the zip file is genuine?</summary><p>The one line checks it for you. For a zip you downloaded yourself, its SHA-256 number is:<br><code id="sha" class="sha"></code><br>In PowerShell,
+        <code>Get-FileHash</code> followed by the file name shows the number of your copy.</p></details>
       <details><summary>May I pass it on?</summary><p>Please send others to this page, so that they get the newest version. Every customer needs a subscription. Copyright QCore Technologies Pvt Ltd, all rights reserved; the free parts it loads keep their own licences.</p></details>
       <p class="ask">Other questions: <a href="mailto:contact@qcore.io?subject=Yojaq%20installation">contact@qcore.io</a></p>
     </div>
@@ -111,7 +173,7 @@
     <p class="mute small">This site sets no cookies and sends nothing anywhere.</p>
   </div>
 </footer>
-<script src="download.js?v=1" defer></script>
+<script src="download.js?v=2" defer></script>
 <script src="nav.js?v=1" defer></script>
 </body>
 </html>

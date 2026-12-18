@@ -1,9 +1,13 @@
 {
  "version": "1.0",
  "file": "download/Yojaq-1.0.zip",
- "size": 125035,
- "sha256": "8dafe11fb392aab13b190a62d2300845746dca837838f37cd310a14f6406e0d9",
- "date": "2026-12-18",
+ "name": "Yojaq-1.0.zip",
+ "size": 138621,
+ "sha256": "2a574253795a7e123c70d78f99151d93adcc46b78e6f7829257800108bcb0b70",
+ "zip": "download/Yojaq-1.0.zip",
+ "zip_size": 138621,
+ "zip_sha256": "2a574253795a7e123c70d78f99151d93adcc46b78e6f7829257800108bcb0b70",
+ "date": "2026-12-19",
  "plans": [
   {
    "name": "Pilot",
