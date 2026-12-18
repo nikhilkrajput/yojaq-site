@@ -16,14 +16,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="#top" aria-label="Yojaq home"><span class="logo" aria-hidden="true"></span>Yojaq <small>by QCore</small></a>
   <nav aria-label="Main">
-    <a href="#inside">How it works</a>
+    <a href="#watch">Watch</a>
+    <a href="#how">How it works</a>
     <a href="#agents">Agents</a>
     <a href="#editions">Editions</a>
     <a href="#questions">Questions</a>
@@ -41,7 +42,7 @@
       documents are never sent to a cloud AI.</p>
     <div class="cta">
       <a class="btn go" href="download.html">Download for Windows</a>
-      <a class="btn" href="#agents">See the agents</a>
+      <a class="btn play" href="#watch">Watch it work <small>45 s</small></a>
     </div>
     <dl class="facts">
       <div><dt>6</dt><dd>agents in the download, and you can add your own</dd></div>
@@ -76,7 +77,127 @@
   </div>
 </section>
 
-<section class="band plane" id="inside">
+<section class="band dark film" id="watch" aria-labelledby="watch-h">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="watch-h">See it work.</h2>
+      <p>A real recording of Yojaq 1.0 on an ordinary laptop: a tender goes in, the answer comes out with its reasons. The minutes the AI spends
+        thinking are cut out. The company and the tender are samples.</p>
+    </div>
+    <div class="player" id="player">
+      <div class="screen">
+        <video id="tour" muted playsinline loop preload="none" poster="video/yojaq-tour.jpg" width="1280" height="800"
+               aria-describedby="tour-text">
+          <source src="video/yojaq-tour.mp4" type="video/mp4">
+        </video>
+        <p class="caption" id="caption" aria-live="off"></p>
+        <button class="toggle" id="toggle" type="button" aria-label="Play the video"><span aria-hidden="true"></span></button>
+      </div>
+      <ol class="chapters" id="chapters">
+        <li><button type="button" data-at="0" data-say="Add the tender as you downloaded it"><i></i><b>1</b> Add the tender</button></li>
+        <li><button type="button" data-at="18.2" data-say="The answer, minutes later: Check first"><i></i><b>2</b> Go, no-go or check first</button></li>
+        <li><button type="button" data-at="25.6" data-say="Every condition: met, not met or to confirm"><i></i><b>3</b> Read why, line by line</button></li>
+        <li><button type="button" data-at="34.1" data-say="Letters, checklists, company profiles"><i></i><b>4</b> Any other office work</button></li>
+      </ol>
+      <p class="mute small" id="tour-text">What the video shows: the tender document is added, Yojaq reads the conditions, compares them with the company's facts and
+        answers Check first: turnover and past orders are met, the ISO 9001 certificate and a NABL load test report are missing. Then a company profile is asked for.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="how-h">How it works, step by step.</h2>
+      <p>Five steps from your company's facts to a bid you can sign. The agents prepare; a person in your company decides, signs and submits.</p>
+    </div>
+    <ol class="flow">
+      <li>
+        <h3>Tell it who you are</h3>
+        <p>On <b>Set up</b> you add your company once: what you make, turnover, registrations, certificates and past orders. Point it to the folder with
+          your profile, certificates and old bids. Words you never want sent to the AI, such as a client's name, go on a list it obeys.</p>
+        <p class="tag">About 10 minutes, once</p>
+      </li>
+      <li>
+        <h3>Opportunities come in</h3>
+        <p>Add a tender you found: the PDF or Word file as you downloaded it. For GeM bids the title and closing date are read from the file. Twice a day,
+          at 08:30 and 15:30, it also reads 20 official grant and innovation pages, such as iDEX, BIRAC, DST, TDB, ANRF, ISRO and the DRDO Technology
+          Development Fund, and keeps the calls that fit your products.</p>
+        <p class="tag">Every item gets a match score you can read</p>
+      </li>
+      <li>
+        <h3>Go, no-go or check first</h3>
+        <p>The program itself reads the key figures from the bid: closing date, EMD, turnover and experience needed. It compares the turnover with yours. The local
+          AI then goes through every condition and marks it met, not met or to confirm, lists the papers you are missing and what to read before you decide.</p>
+        <p class="tag">3 to 6 minutes on a 16 GB laptop</p>
+      </li>
+      <li>
+        <h3>A first draft in your words</h3>
+        <p>One press writes the bid: cover letter, your understanding of the need, the solution, a work plan within the delivery time, a compliance table and the
+          list of enclosures. Where your papers do not prove a point, it writes <code>[CONFIRM]</code> instead of a claim. No price is filled in. Download it for Word.</p>
+        <p class="tag">Built from your own documents</p>
+      </li>
+      <li>
+        <h3>Nothing slips</h3>
+        <p>Reminders 7, 3 and 1 days before a closing date. A daily report on what is new and what closes soon. Alerts by email or Telegram, if you want them.
+          Under <b>Ask the agents</b>: checklists, letters, company profiles and answers from your own documents, with the file named.</p>
+        <p class="tag">Runs on its own each day</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band plane" id="answer" aria-labelledby="answer-h">
+  <div class="wrap answer">
+    <div>
+      <h2 id="answer-h">A real answer, as written.</h2>
+      <p class="lead2">From the recording above: a sample tender for 260 office and visitor chairs, checked for a sample furniture maker on a laptop.</p>
+      <p class="mute">The agent is careful by design. It says No-go only for a certain blocker; anything it cannot prove from your papers becomes Check first.
+        The turnover is compared by the program itself, not by the AI. A small model on a laptop still makes mistakes, like the one marked here. Larger editions use a stronger model.</p>
+    </div>
+    <figure class="doc" aria-label="Excerpt of a bid analysis">
+      <p class="v"><span>Verdict</span> Check first</p>
+      <p class="why">Turnover meets requirement, but ISO 9001 certificate and NABL load test report are missing; past performance and technical compliance not fully verified.</p>
+      <table>
+        <thead><tr><th scope="col">Condition in the bid</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td>Manufacturer or authorised dealer</td><td class="ok">Met</td></tr>
+          <tr><td>Average turnover Rs 40 lakh, last 3 years</td><td class="ok">Met</td></tr>
+          <tr><td>One similar order of Rs 5 lakh or more</td><td class="ok">Met</td></tr>
+          <tr><td>ISO 9001 certificate of the manufacturer</td><td class="no"><span>Not met</span></td></tr>
+          <tr><td>Load test report of a NABL laboratory</td><td class="no"><span>Not met</span></td></tr>
+          <tr><td>Warranty of 3 years on site</td><td class="tc"><span>Not stated</span></td></tr>
+          <tr><td>EMD Rs 29,000, MSEs with Udyam exempt</td><td class="ok">Met</td></tr>
+        </tbody>
+      </table>
+      <p class="chk">Checked by program: the bid needs Rs 40 lakh, the company has Rs 62 lakh: met.</p>
+      <p class="chk"><b>One mistake:</b> the bid does ask for a 3-year on-site warranty. The agent missed it. This is why every line is shown, and why a person decides.</p>
+      <figcaption>Wording as written by the agent, shortened to 7 of its 11 lines. The full answer also lists the papers to prepare and what to read before deciding.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="spec" aria-labelledby="spec-h">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="spec-h">What is inside.</h2>
+      <p>Plain facts for the person who looks after your computers.</p>
+    </div>
+    <dl class="spec">
+      <div><dt>AI model</dt><dd>Qwen3 4B Instruct (Apache 2.0), run by Ollama on your own PC. Larger editions use a bigger model on your own server.</dd></div>
+      <div><dt>Program</dt><dd>Python. It opens in your web browser, at an address only this computer can reach.</dd></div>
+      <div><dt>Your files</dt><dd>Stay in a folder you choose. Nothing is uploaded, to us or to anyone.</dd></div>
+      <div><dt>Internet</dt><dd>Only to read official public pages, and to send the alerts you set up.</dd></div>
+      <div><dt>Safety rules</dt><dd>No invented numbers or certificates. Never submits, sends, pays or signs. It ignores orders hidden in documents. Personal ID papers are refused.</dd></div>
+      <div><dt>Subscription key</dt><dd>Checked on your computer. Nothing is reported back to us.</dd></div>
+      <div><dt>Needs</dt><dd>Windows 10 or 11, 16 GB memory, 10 GB free space.</dd></div>
+      <div><dt>Limits</dt><dd>Scans without text cannot be read. One person at a time. A new tender list from the portals needs a licensed source, agreed in a project.</dd></div>
+    </dl>
+    <p class="cta"><a class="btn go" href="download.html">Download for Windows</a></p>
+  </div>
+</section>
+
+<section class="band" id="inside">
   <div class="wrap">
     <div class="split">
       <h2>Your documents stay in your building.</h2>
@@ -297,6 +418,7 @@
     <button class="btn add" type="button" aria-pressed="false">Add</button>
   </li>
 </template>
-<script src="app.js?v=5" defer></script>
+<script src="app.js?v=6" defer></script>
+<script src="tour.js?v=1" defer></script>
 </body>
 </html>
