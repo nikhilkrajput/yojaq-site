@@ -3,7 +3,7 @@
 * { box-sizing: border-box; margin: 0; }
 html, body { background: #0b0d10; color: #ecebe6; font-family: "Hanken Grotesk", system-ui, sans-serif; }
 .room { min-height: 100svh; display: grid; place-content: center; gap: 18px; padding: 16px; }
-.frame { width: min(100%, calc((100svh - 90px) * 16 / 9)); margin-inline: auto; }
+.frame { width: min(calc(100vw - 32px), calc((100svh - 90px) * 16 / 9)); margin-inline: auto; }
 .embed .room { padding: 0; min-height: 0; gap: 0; }
 .embed .frame { width: min(100vw, calc(100svh * 16 / 9)); }
 .embed .words { display: none; }

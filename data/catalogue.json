@@ -22,7 +22,7 @@
    "name": "Office server",
    "for_": "Companies up to about 50 staff",
    "hardware": "One GPU server or workstation",
-   "agents": "Up to 20 agents",
+   "agents": "Yojaq Work: three teams of agents, with managers and reviewers",
    "model": "30 to 35 billion parameter local model",
    "payLink": "",
    "max": "20"
@@ -32,7 +32,7 @@
    "name": "Enterprise / air-gapped",
    "for_": "Defence, PSU, banks, hospitals",
    "hardware": "Your own servers, no internet needed",
-   "agents": "Any number of agents",
+   "agents": "Yojaq Work: any number of teams and agents",
    "model": "Open model of your choice",
    "payLink": "",
    "max": "Any"
