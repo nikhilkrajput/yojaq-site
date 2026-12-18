@@ -180,7 +180,8 @@
     sync();
   }
 
-  start().catch((e) => {
+  // coming from another page to a section here: the list above it has just grown, so go to the section again
+  start().then(() => { const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) requestAnimationFrame(() => t.scrollIntoView()); }).catch((e) => {
     $('#grid').textContent = 'The agent list could not be loaded. Please refresh the page.';
     console.error(e);
   });

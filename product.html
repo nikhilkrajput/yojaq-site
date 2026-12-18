@@ -8,31 +8,35 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23ffe600' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://nikhilkrajput.github.io/yojaq-site/product.html">
 <meta property="og:title" content="Yojaq 1.0: the product in detail">
-<meta property="og:description" content="Screen by screen: what Yojaq does on your own Windows computer.">
+<meta property="og:description" content="Screen by screen: what Yojaq does on your own computer.">
 <meta property="og:image" content="https://nikhilkrajput.github.io/yojaq-site/video/yojaq-tour.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="index.html" aria-label="Yojaq home"><span class="logo" aria-hidden="true"></span>Yojaq <small>by QCore</small></a>
-  <nav aria-label="Main" class="plain">
-    <a href="index.html#watch">Watch</a>
+  <nav aria-label="Main">
+    <a href="index.html#player">Watch</a>
+    <a href="index.html#how">How it works</a>
     <a href="product.html" aria-current="page">Product</a>
+    <a href="index.html#agents">Agents</a>
     <a href="index.html#editions">Editions</a>
-    <a class="get" href="download.html">Download</a>
+    <a href="index.html#questions">Questions</a>
+    <a class="cart" href="index.html#package">Package <span id="cartCount">0</span></a>
   </nav>
+  <a class="get" href="download.html">Download</a>
 </header>
 
 <main id="main">
 <section class="pd-hero">
   <div class="wrap">
-    <p class="kicker">Yojaq 1.0 for Windows</p>
+    <p class="kicker">Yojaq 1.0</p>
     <h1>The product, screen by screen.</h1>
-    <p class="lead">Yojaq is a program for your own Windows computer. It reads tender documents and official grant pages, tells you go, no-go or check first with
+    <p class="lead">Yojaq is a program for your own computer. It reads tender documents and official grant pages, tells you go, no-go or check first with
       the reasons, writes the first draft of the bid from your own papers, and keeps track of closing dates. An AI model runs on the same computer, so your
       documents are not sent to a cloud service. A person in your company always decides, signs and submits.</p>
     <dl class="pd-facts">
@@ -164,7 +168,7 @@
       <ul class="pd-list">
         <li><b>Instant alerts</b> for strong new matches; weaker ones are collected into a digest.</li>
         <li><b>Reminders</b> 7, 3 and 1 days before the closing date of every shortlisted item.</li>
-        <li><b>Where:</b> Windows pop-ups always; email or Telegram after you press <b>Set up alerts</b> and enter the details. Messages that cannot be sent wait up to 7 days.</li>
+        <li><b>Where:</b> pop-up messages on the computer always; email or Telegram after you press <b>Set up alerts</b> and enter the details. Messages that cannot be sent wait up to 7 days.</li>
       </ul>
     </section>
 
@@ -257,7 +261,7 @@
       <table class="pd-table">
         <thead><tr><th scope="col"></th><th scope="col">Laptop (this download)</th><th scope="col">Office server</th><th scope="col">Enterprise / air-gapped</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Runs on</th><td>One Windows PC, 16 GB</td><td>One GPU server or workstation</td><td>Your own servers, no internet needed</td></tr>
+          <tr><th scope="row">Runs on</th><td>One computer, 16 GB</td><td>One GPU server or workstation</td><td>Your own servers, no internet needed</td></tr>
           <tr><th scope="row">AI model</th><td>Small local model</td><td>30 to 35 billion parameter local model</td><td>Open model of your choice</td></tr>
           <tr><th scope="row">Agents</th><td>6 built in and up to 3 of your own</td><td>Up to 20</td><td>Any number</td></tr>
           <tr><th scope="row">People</th><td>One</td><td>A team</td><td>Several teams</td></tr>
@@ -265,7 +269,7 @@
           <tr><th scope="row">How you get it</th><td><a href="download.html">Download</a> and install yourself</td><td colspan="2">We install it with you; <a href="index.html#package">ask for a quote</a></td></tr>
         </tbody>
       </table>
-      <p class="cta"><a class="btn go" href="download.html">Download for Windows</a> <a class="btn" href="index.html#watch">Watch it work</a></p>
+      <p class="cta"><a class="btn go" href="download.html">Download</a> <a class="btn" href="film.html" data-film>The 1-minute film</a> <a class="btn" href="index.html#player">Watch it work</a></p>
     </section>
   </div>
 </div>
@@ -279,5 +283,11 @@
   </div>
 </footer>
 <script src="toc.js?v=1" defer></script>
+<script src="nav.js?v=1" defer></script>
+<dialog class="filmbox" id="filmbox" aria-label="Yojaq in one minute">
+  <button class="close" type="button" aria-label="Close the film">&#x2715;</button>
+  <div class="fb"></div>
+</dialog>
+<script src="filmbox.js?v=1" defer></script>
 </body>
 </html>

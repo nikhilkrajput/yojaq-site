@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yojaq by QCore</title>
-<meta name="claude:search" content="Product website for Yojaq, a Windows program with AI agents for Indian businesses that judge tenders go or no-go, draft bids and watch grant pages on the customer's own computer. Visitors download it, browse a filterable catalogue of agents, pick an edition and prepare a quote request. White and black monograph look with concrete grey planes, a phone chat mock-up and a cut-away drawing of a company building.">
-<meta name="description" content="Add a tender PDF: Yojaq tells you go or no-go, lists what is missing and writes the first draft. Download it for Windows. It runs on your own computer; your documents are not sent to a cloud AI.">
+<meta name="claude:search" content="Product website for Yojaq, a program with AI agents for Indian businesses that judge tenders go or no-go, draft bids and watch grant pages on the customer's own computer. Visitors download it, browse a filterable catalogue of agents, pick an edition and prepare a quote request. White and black monograph look with concrete grey planes, a phone chat mock-up and a cut-away drawing of a company building.">
+<meta name="description" content="Add a tender PDF: Yojaq tells you go or no-go, lists what is missing and writes the first draft. Download it. It runs on your own computer; your documents are not sent to a cloud AI.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23ffe600' stroke-width='3'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yojaq by QCore">
@@ -16,22 +16,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="#top" aria-label="Yojaq home"><span class="logo" aria-hidden="true"></span>Yojaq <small>by QCore</small></a>
   <nav aria-label="Main">
-    <a href="#watch">Watch</a>
+    <a href="#player">Watch</a>
     <a href="#how">How it works</a>
     <a href="product.html">Product</a>
     <a href="#agents">Agents</a>
     <a href="#editions">Editions</a>
     <a href="#questions">Questions</a>
     <a class="cart" href="#package">Package <span id="cartCount">0</span></a>
-    <a class="get" href="download.html">Download</a>
   </nav>
+  <a class="get" href="download.html">Download</a>
 </header>
 
 <main id="main">
@@ -39,11 +39,12 @@
   <div class="copy">
     <h1>Go or no-go on every tender.</h1>
     <p class="lead">Add the tender PDF. Yojaq tells you go or no-go with the reasons, lists the papers you are missing and
-      writes the first draft. It also watches official grant pages twice a day. It runs on your own Windows computer, so your
+      writes the first draft. It also watches official grant pages twice a day. It runs on your own computer, so your
       documents are never sent to a cloud AI.</p>
     <div class="cta">
-      <a class="btn go" href="download.html">Download for Windows</a>
-      <a class="btn play" href="#watch">Watch it work <small>45 s</small></a>
+      <a class="btn go" href="download.html">Download</a>
+      <a class="btn play" href="#player">Watch it work <small>45 s</small></a>
+      <a class="btn film" href="film.html" data-film>The film <small>1 min</small></a>
     </div>
     <dl class="facts">
       <div><dt>6</dt><dd>agents in the download, and you can add your own</dd></div>
@@ -195,7 +196,7 @@
       <div><dt>Needs</dt><dd>Windows 10 or 11, 16 GB memory, 10 GB free space.</dd></div>
       <div><dt>Limits</dt><dd>Scans without text cannot be read. One person at a time. A new tender list from the portals needs a licensed source, agreed in a project.</dd></div>
     </dl>
-    <p class="cta"><a class="btn go" href="download.html">Download for Windows</a></p>
+    <p class="cta"><a class="btn go" href="download.html">Download</a></p>
   </div>
 </section>
 
@@ -382,7 +383,7 @@
         <p>Not yet independently. Sandesh uses standard published algorithms (X25519, ML-KEM-768, XChaCha20-Poly1305). We can walk
           your team through the design and the source under NDA. Email alerts are available if you prefer.</p></details>
       <details><summary>What hardware do we need?</summary>
-        <p>The download runs on one Windows 10 or 11 PC with 16 GB of memory and 10 GB of free space; its smaller model writes shorter, simpler drafts.
+        <p>The download runs on one computer with 16 GB of memory and 10 GB of free space; its smaller model writes shorter, simpler drafts.
           The Office server edition needs one GPU server or workstation. We can advise on hardware.</p></details>
       <details><summary>How do I buy it?</summary>
         <p><a href="download.html">Download it</a>, look around and set up your company first. Then choose a plan and write to us. After the payment we send a
@@ -420,7 +421,12 @@
     <button class="btn add" type="button" aria-pressed="false">Add</button>
   </li>
 </template>
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 <script src="tour.js?v=1" defer></script>
+<dialog class="filmbox" id="filmbox" aria-label="Yojaq in one minute">
+  <button class="close" type="button" aria-label="Close the film">&#x2715;</button>
+  <div class="fb"></div>
+</dialog>
+<script src="filmbox.js?v=1" defer></script>
 </body>
 </html>
